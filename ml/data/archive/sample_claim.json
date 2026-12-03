@@ -1,0 +1,22 @@
+{
+  "claim_id": "0b61b4d0-c822-4e02-ab4e-cbe740ea9e45",
+  "claim_submission_date": "2023-12-05",
+  "claim_year": 2023,
+  "claim_quarter": "Q4",
+  "payer_type": "Commercial_HMO",
+  "provider_specialty": "Pulmonology",
+  "place_of_service_code": 2,
+  "place_of_service_desc": "Telehealth",
+  "cpt_code": "94010",
+  "modifier": "GT",
+  "primary_icd10_dx": "I10",
+  "primary_icd10_desc": "Essential_hypertension",
+  "secondary_icd10_dx": null,
+  "secondary_dx_count": 0,
+  "prior_auth_required": true,
+  "prior_auth_obtained": true,
+  "documentation_completeness": 0.37,
+  "claim_amount_usd": 146.02,
+  "denial_category": "coding_error",
+  "denial_reason_code": "CO-97"
+}

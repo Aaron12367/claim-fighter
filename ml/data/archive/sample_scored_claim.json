@@ -1,0 +1,9 @@
+{
+  "claim_id": "0b61b4d0-c822-4e02-ab4e-cbe740ea9e45",
+  "risk_score": 0.9996,
+  "model": "xgboost_archive",
+  "semantics": "P(successful appeal | denied claim)",
+  "flagged": true,
+  "denial_category": "coding_error",
+  "recommended_action": "escalate_to_appeal"
+}

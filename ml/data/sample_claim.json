@@ -1,0 +1,11 @@
+{
+  "claim_id": "CLM-9001",
+  "amount": 151678,
+  "diagnosis_code": "I10",
+  "hospital_type": "tier_2",
+  "policy_tenure_months": 26,
+  "past_claims_count": 1,
+  "claim_description": "Patient aged 58 with diagnosis code I10 was treated at a Tier 2 hospital in a Standard room for 6 days, including 1 ICU days. The policy had been active for 26 months and the net claim was INR 151,678. The insurer rejected the claim citing the waiting period, but the treatment timing and policy tenure are disputed.",
+  "rejection_reason": "waiting_period",
+  "insurer_decision": "rejected"
+}

@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-11-27T18:48:58.532930Z",
+  "selection_reason": "Preferred model 'xgboost' is within 0.020 F1 of the best model.",
+  "best_by_f1": "xgboost",
+  "selected_as_risk_scorer": "xgboost",
+  "retained_quick_filter": "nb_text",
+  "semantics": "P(ombudsman overturns rejection)",
+  "threshold": 0.5,
+  "warning": "Synthetic rule-proxy labels, not verified IRDAI decisions. The default pipeline is facts-only and splits before preprocessing. Do not treat these metrics as real-world ombudsman accuracy.",
+  "ranking": [
+    {
+      "name": "xgboost",
+      "accuracy": 0.65,
+      "precision": 0.5757575757575758,
+      "recall": 0.5757575757575758,
+      "f1": 0.5757575757575758,
+      "roc_auc": 0.6660219213410703
+    },
+    {
+      "name": "decision_tree",
+      "accuracy": 0.6,
+      "precision": 0.5121951219512195,
+      "recall": 0.6363636363636364,
+      "f1": 0.5675675675675675,
+      "roc_auc": 0.6492585428755642
+    },
+    {
+      "name": "nb_text",
+      "accuracy": 0.6625,
+      "precision": 0.7142857142857143,
+      "recall": 0.30303030303030304,
+      "f1": 0.425531914893617,
+      "roc_auc": 0.6079948420373952
+    }
+  ],
+  "candidates": [
+    {
+      "name": "nb_text",
+      "accuracy": 0.6625,
+      "precision": 0.7142857142857143,
+      "recall": 0.30303030303030304,
+      "f1": 0.425531914893617,
+      "roc_auc": 0.6079948420373952
+    },
+    {
+      "name": "decision_tree",
+      "accuracy": 0.6,
+      "precision": 0.5121951219512195,
+      "recall": 0.6363636363636364,
+      "f1": 0.5675675675675675,
+      "roc_auc": 0.6492585428755642
+    },
+    {
+      "name": "xgboost",
+      "accuracy": 0.65,
+      "precision": 0.5757575757575758,
+      "recall": 0.5757575757575758,
+      "f1": 0.5757575757575758,
+      "roc_auc": 0.6660219213410703
+    }
+  ]
+}

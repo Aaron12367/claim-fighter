@@ -1,0 +1,41 @@
+{
+  "model": "xgboost",
+  "semantics": "P(ombudsman overturns rejection)",
+  "generated_at": "2026-11-27T18:48:58.446039Z",
+  "n_rows": 400,
+  "n_train": 320,
+  "n_test": 80,
+  "n_features": 63,
+  "feature_set": "strict_facts_only",
+  "excluded_columns": [
+    "rejection_reason",
+    "diagnosis_code",
+    "waiting_period_violation"
+  ],
+  "preprocessing": "fit on training split only",
+  "label_mapping": {
+    "0": "upheld",
+    "1": "overturned"
+  },
+  "warning": "Synthetic rule-proxy labels, not verified IRDAI decisions. Use these metrics as a pipeline sanity check, not real-world accuracy.",
+  "accuracy": 0.65,
+  "precision": 0.5757575757575758,
+  "recall": 0.5757575757575758,
+  "f1": 0.5757575757575758,
+  "roc_auc": 0.6660219213410703,
+  "confusion_matrix": [
+    [
+      33,
+      14
+    ],
+    [
+      14,
+      19
+    ]
+  ],
+  "tn": 33,
+  "fp": 14,
+  "fn": 14,
+  "tp": 19,
+  "threshold": 0.5
+}

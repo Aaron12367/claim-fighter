@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+models/*.joblib
+models/*.pkl
+data/processed/*.csv
+logs/*.csv
+
+!models/.gitkeep
+!logs/.gitkeep
+!data/processed/.gitkeep
+!data/synthetic/.gitkeep
+models/**/*.joblib
+models/**/*.pkl

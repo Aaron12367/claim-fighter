@@ -1,0 +1,13 @@
+{
+  "claim_year": 2022.0,
+  "secondary_dx_count": 1.0,
+  "documentation_completeness": 0.46,
+  "claim_amount_usd": 431.86,
+  "prior_auth_required": 0.0,
+  "prior_auth_obtained": 1.0,
+  "requires_prior_auth": 0.0,
+  "auth_lead_time_days": 0.0,
+  "historical_denial_rate": 0.173,
+  "avg_payment_turnaround_days": 29.0,
+  "timely_filing_limit_days": 180.0
+}

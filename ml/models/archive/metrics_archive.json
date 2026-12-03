@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-11-27T09:20:21.429634Z",
+  "dataset": "CMS-style claims archive (claims_main + denial_labels + payer_rules)",
+  "task": "Appeal success for already-denied claims",
+  "semantics": "P(successful appeal | denied claim)",
+  "target": "appeal_success_probability >= 0.5",
+  "n_train": 23597,
+  "n_val": 4965,
+  "n_test": 5102,
+  "positive_rate": 0.38854562737642584,
+  "feature_count": 159,
+  "selected_model": "xgboost_archive",
+  "selected_threshold": 0.2,
+  "candidates": {
+    "xgboost_archive": {
+      "threshold": 0.2,
+      "val": {
+        "accuracy": 0.9814702920443101,
+        "precision": 0.9700050838840875,
+        "recall": 0.9829984544049459,
+        "f1": 0.9764585465711362,
+        "roc_auc": 0.9963039970123948,
+        "confusion_matrix": [
+          [
+            2965,
+            59
+          ],
+          [
+            33,
+            1908
+          ]
+        ],
+        "tn": 2965,
+        "fp": 59,
+        "fn": 33,
+        "tp": 1908,
+        "threshold": 0.2
+      },
+      "test": {
+        "accuracy": 0.9843198745589965,
+        "precision": 0.9734643734643734,
+        "recall": 0.987045341305431,
+        "f1": 0.9802078179119248,
+        "roc_auc": 0.9968997845183216,
+        "confusion_matrix": [
+          [
+            3041,
+            54
+          ],
+          [
+            26,
+            1981
+          ]
+        ],
+        "tn": 3041,
+        "fp": 54,
+        "fn": 26,
+        "tp": 1981,
+        "threshold": 0.2
+      }
+    },
+    "decision_tree_archive": {
+      "threshold": 0.5200000000000002,
+      "val": {
+        "accuracy": 0.980060422960725,
+        "precision": 0.9698979591836735,
+        "recall": 0.979392065945389,
+        "f1": 0.9746218918226096,
+        "roc_auc": 0.9946549022894978,
+        "confusion_matrix": [
+          [
+            2965,
+            59
+          ],
+          [
+            40,
+            1901
+          ]
+        ],
+        "tn": 2965,
+        "fp": 59,
+        "fn": 40,
+        "tp": 1901,
+        "threshold": 0.5200000000000002
+      },
+      "test": {
+        "accuracy": 0.981967855742846,
+        "precision": 0.9733069698467622,
+        "recall": 0.9810662680617838,
+        "f1": 0.9771712158808933,
+        "roc_auc": 0.995542338487346,
+        "confusion_matrix": [
+          [
+            3041,
+            54
+          ],
+          [
+            38,
+            1969
+          ]
+        ],
+        "tn": 3041,
+        "fp": 54,
+        "fn": 38,
+        "tp": 1969,
+        "threshold": 0.5200000000000002
+      }
+    }
+  }
+}

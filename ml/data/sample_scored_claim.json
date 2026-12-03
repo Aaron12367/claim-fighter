@@ -1,0 +1,7 @@
+{
+  "claim_id": "CLM-9001",
+  "risk_score": 0.9451,
+  "model": "xgboost",
+  "semantics": "P(ombudsman overturns rejection)",
+  "flagged": true
+}

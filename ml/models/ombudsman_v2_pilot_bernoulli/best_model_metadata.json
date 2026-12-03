@@ -1,0 +1,99 @@
+{
+  "feature_set": "C",
+  "model": "nb_text",
+  "numeric_columns": [
+    "age",
+    "annual_income_inr",
+    "bmi",
+    "alcohol_units_per_week",
+    "stress_level_score",
+    "sum_insured",
+    "policy_tenure_months",
+    "past_claims_count",
+    "hospital_bill_amount",
+    "pre_hospitalization_expense",
+    "post_hospitalization_expense",
+    "non_payable_items",
+    "deductible_amount",
+    "co_pay_amount",
+    "total_claim_amount",
+    "claim_to_sum_ratio",
+    "non_payable_share",
+    "severity",
+    "icu_days",
+    "length_of_stay",
+    "cashless_claim",
+    "has_diabetes",
+    "has_hypertension",
+    "family_history_cardiac",
+    "is_high_end_room",
+    "pre_existing_proxy",
+    "waiting_period_months",
+    "ped_waiting_period_months",
+    "waiting_period_served",
+    "ped_waiting_served",
+    "waiting_period_applicable",
+    "condition_disclosed",
+    "room_upgrade",
+    "room_upgrade_medically_necessary",
+    "lower_room_available",
+    "has_pre_existing_condition",
+    "claim_exceeds_sum_insured",
+    "documentation_completeness",
+    "essential_document_missing",
+    "missing_documents_count",
+    "policy_rider"
+  ],
+  "categorical_columns": [
+    "gender",
+    "marital_status",
+    "occupation_type",
+    "tobacco_usage",
+    "physical_activity_level",
+    "diet_type",
+    "policy_type",
+    "hospital_tier",
+    "hospital_type",
+    "room_category",
+    "agent_channel",
+    "rejection_reason",
+    "room_rent_limit",
+    "diagnosis_group",
+    "diagnosis_code",
+    "documentation_status"
+  ],
+  "text_variant": "C",
+  "holdout_metrics": {
+    "accuracy": 0.5366666666666666,
+    "precision": 0.5380622837370242,
+    "recall": 0.9658385093167702,
+    "f1": 0.6911111111111111,
+    "roc_auc": 0.5730819071450913,
+    "confusion_matrix": [
+      [
+        11,
+        267
+      ],
+      [
+        11,
+        311
+      ]
+    ],
+    "tn": 11,
+    "fp": 267,
+    "fn": 11,
+    "tp": 311,
+    "threshold": 0.5
+  },
+  "best_params": {
+    "tfidf__sublinear_tf": true,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ],
+    "tfidf__min_df": 1,
+    "tfidf__max_features": 5000,
+    "nb__fit_prior": true,
+    "nb__alpha": 2.0
+  }
+}

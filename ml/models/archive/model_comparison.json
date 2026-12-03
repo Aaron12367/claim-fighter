@@ -1,0 +1,8 @@
+{
+  "selected_model": "xgboost_archive",
+  "selected_threshold": 0.2,
+  "semantics": "P(successful appeal | denied claim)",
+  "test_accuracy": 0.9843198745589965,
+  "test_f1": 0.9802078179119248,
+  "test_roc_auc": 0.9968997845183216
+}
